@@ -6,3 +6,11 @@ Please download the above and import into a collection to test your webpage with
 [Exercise data](files/data.xlsx)
 
 Exercise data to be used for computer vision problems.
+
+[Exercise json data](files/exe_data.json)
+
+Exercise json data: contains 74 frames
+
+[Reference json data](files/ref_data.json)
+
+Exercise json data: contains 56 frames
