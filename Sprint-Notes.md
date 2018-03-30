@@ -17,3 +17,13 @@
 8. Add outlines to the current skeleton.
 
 9. Lay the groundwork for doing DTW on the data
+
+**Sprint 04/16-04/30 goals:**
+
+1. Allow DTW to run on the frontend. Save DTW results to exercise model, ie numReps completed per session.
+
+2. Give feedback on the number of repetitions on the UI while the patient is doing exercise.
+
+3. Allow charts to read and display data for DTW, and number of repetitions, number of sessions (all that should be in the exercise model because of task 1 and data from Sprint 1)
+
+4. Add at least textual motivation for exercises we have on hand.
