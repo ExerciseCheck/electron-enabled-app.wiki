@@ -26,4 +26,6 @@
 
 3. Allow charts to read and display data for DTW, and number of repetitions, number of sessions (all that should be in the exercise model because of task 1 and data from Sprint 1)
 
-4. Add at least textual motivation for exercises we have on hand.
+4. User should be given feedback if they fall out of sync, and their current bodyFrame data should be discarded. Exercise session must be restarted in this case.
+
+5. Add at least textual motivation for exercises we have on hand.
