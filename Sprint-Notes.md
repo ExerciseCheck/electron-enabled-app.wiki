@@ -15,3 +15,5 @@
 7. Implement Posture Comparison in Javascript and integrate it into Exercise Start/Perform/End flow
 
 8. Add outlines to the current skeleton.
+
+9. Lay the groundwork for doing DTW on the data
