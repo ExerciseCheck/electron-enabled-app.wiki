@@ -5,7 +5,7 @@ For developers, there is [good documentation available online](https://docs.micr
 ***
 How does Kinect detect distances? Checkout the YouTube video below to understand how the Kinect is able to detect the distances of the objects in front of it. This distance information is crucial when detecting the human skeleton and joints.
 
-[![How does Kinect detect distances](https://img.youtube.com/vi/uq9SEJxZiUg/0.jpg)](https://www.youtube.com/watch?v=uq9SEJxZiUg)
+[![How does Kinect detect distances](https://img.youtube.com/vi/uq9SEJxZiUg/0.jpg)](https://www.youtube.com/watch?v=uq9SEJxZiUg) [![Kinect infrared dots](https://img.youtube.com/vi/dTKlNGSH9Po/0.jpg)](https://www.youtube.com/watch?v=dTKlNGSH9Po)
 
-<sub><sup>Click the image to open the YouTube video</sup></sub>
+<sub><sup>Click the images above to open the YouTube videos</sup></sub>
 
