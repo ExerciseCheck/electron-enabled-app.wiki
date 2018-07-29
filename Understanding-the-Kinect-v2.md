@@ -12,3 +12,5 @@ How does Kinect detect distances? Checkout the YouTube video below to understand
 For the hardware geek in you, check out the detailed tear-down and discussion video of the Kinect v2 below. It is very fascinating!
 
 [![Kinect tear-down](https://img.youtube.com/vi/-RELJD0LBg8/0.jpg)](https://www.youtube.com/watch?v=-RELJD0LBg8)
+
+<sub><sup>Click the image above to open the YouTube video</sup></sub>
